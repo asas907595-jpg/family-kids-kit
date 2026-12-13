@@ -83,4 +83,4 @@ python3 scripts/verify_site.py --run-js
 
 ## 문의
 
-asas907593@gmail.com
+asas907595@gmail.com
