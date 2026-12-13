@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다자녀 혜택 자가진단 &amp; 감면액 계산기 (2026) | 다둥이육아랩</title>
+<meta name="description" content="2026년 다자녀 기준으로 자동차 취득세, 전기·도시가스·수도, 공공체육시설, 국립자연휴양림, KTX, K-패스, 고속도로 감면 대상과 연간 절감액을 계산합니다.">
+<link rel="canonical" href="https://asas907595-jpg.github.io/family-kids-kit/calculators/multichild-discount.html">
+<meta name="theme-color" content="#d96a4c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="다자녀 혜택 자가진단 &amp; 감면액 계산기">
+<meta property="og:description" content="2자녀부터 되는 혜택과 아직 3자녀부터인 혜택을 구분해 연간 절감액을 계산합니다.">
+<meta property="og:url" content="https://asas907595-jpg.github.io/family-kids-kit/calculators/multichild-discount.html">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2724184968728867" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "다자녀 혜택 자가진단 및 감면액 계산기",
+  "url": "https://asas907595-jpg.github.io/family-kids-kit/calculators/multichild-discount.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "ko",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="다둥이육아랩 홈">
+      <span class="brand-mark" aria-hidden="true">🌱</span>
+      <span class="brand-text"><strong>다둥이육아랩</strong><small>FamilyKids Kit</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">☰ 메뉴</button>
+    <nav class="site-nav" id="siteNav" aria-label="주요 메뉴">
+      <a href="index.html" aria-current="page">지원금 계산기</a>
+      <a href="../guides/index.html">육아 가이드</a>
+      <a href="../index.html#age">연령별 혜택</a>
+      <a href="../index.html#checklist">다자녀 체크리스트</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="위치">
+        <a href="../index.html">홈</a><span aria-hidden="true">›</span><a href="index.html">지원금 계산기</a><span aria-hidden="true">›</span><span>다자녀 감면액</span>
+      </nav>
+      <h1>다자녀 혜택 자가진단 &amp; 감면액 계산기</h1>
+      <p>다자녀 기준은 제도마다 다릅니다. 자녀 수와 평소 이용 금액을 넣으면 어떤 혜택이 대상인지, 1년에 얼마를 아낄 수 있는지 항목별로 보여 드립니다.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="calc-layout">
+        <form class="calc-form" id="multiForm" novalidate>
+          <h2>가구 정보 입력</h2>
+          <div class="field">
+            <label for="childCount">만 19세 미만 자녀 수</label>
+            <select id="childCount" name="childCount">
+              <option value="1">1명</option>
+              <option value="2" selected>2명</option>
+              <option value="3">3명</option>
+              <option value="4">4명</option>
+              <option value="5">5명 이상</option>
+            </select>
+            <span class="hint">취득세는 만 18세 미만, 휴양림·고속도로는 만 19세 미만 기준입니다. 여기서는 19세 미만으로 통일했습니다.</span>
+          </div>
+
+          <fieldset class="field-group">
+            <legend>자동차 취득세</legend>
+            <div class="field">
+              <label for="carTax">취득세 예상액 (원)</label>
+              <input type="number" id="carTax" name="carTax" value="1400000" min="0" max="100000000" step="10000" inputmode="numeric">
+              <span class="hint">차량가격의 약 7% 수준입니다. 모르면 비워 두세요.</span>
+            </div>
+            <div class="field mb-0">
+              <label for="carSeats">차량 승차정원</label>
+              <select id="carSeats" name="carSeats">
+                <option value="under6" selected>6인 이하 승용차</option>
+                <option value="over7">7~10인승 승용·15인승 이하 승합</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>공공요금 (월 평균)</legend>
+            <div class="field">
+              <label for="electricity">주택용 전기요금 (원)</label>
+              <input type="number" id="electricity" name="electricity" value="60000" min="0" max="10000000" step="1000" inputmode="numeric">
+              <span class="hint">3자녀 이상이면 월 30%, 최대 16,000원 할인.</span>
+            </div>
+            <div class="field">
+              <label for="gasType">도시가스 사용 형태</label>
+              <select id="gasType" name="gasType">
+                <option value="none">해당 없음</option>
+                <option value="cook">취사용</option>
+                <option value="heating" selected>난방 겸용</option>
+              </select>
+            </div>
+            <div class="field mb-0">
+              <label for="water">수도·하수도 요금 (원)</label>
+              <input type="number" id="water" name="water" value="25000" min="0" max="10000000" step="1000" inputmode="numeric">
+            </div>
+            <div class="field mt-2 mb-0">
+              <label for="waterRate">수도 감면율 (지자체 조례)</label>
+              <select id="waterRate" name="waterRate">
+                <option value="20">20%</option>
+                <option value="30" selected>30%</option>
+                <option value="50">50%</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend>여가·교통 (월 평균)</legend>
+            <div class="field">
+              <label for="gym">공공체육시설 이용료 (원)</label>
+              <input type="number" id="gym" name="gym" value="60000" min="0" max="10000000" step="1000" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="gymRate">체육시설 감면율</label>
+              <select id="gymRate" name="gymRate">
+                <option value="20">20%</option>
+                <option value="30" selected>30%</option>
+                <option value="50">50%</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="forestPrice">휴양림 1박 요금 (원)</label>
+                <input type="number" id="forestPrice" name="forestPrice" value="120000" min="0" max="10000000" step="1000" inputmode="numeric">
+              </div>
+              <div class="field">
+                <label for="forestNights">연간 숙박 일수</label>
+                <input type="number" id="forestNights" name="forestNights" value="2" min="0" max="30" step="1" inputmode="numeric">
+              </div>
+            </div>
+            <div class="field">
+              <label for="forestSeason">휴양림 이용 시기</label>
+              <select id="forestSeason" name="forestSeason">
+                <option value="weekday" selected>비수기 주중 (30%)</option>
+                <option value="weekend">성수기·주말 (10%)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ktx">KTX·SRT 연간 이용액 (원)</label>
+              <input type="number" id="ktx" name="ktx" value="400000" min="0" max="100000000" step="10000" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="kpass">K-패스 월 대중교통 이용액 (원)</label>
+              <input type="number" id="kpass" name="kpass" value="60000" min="0" max="10000000" step="1000" inputmode="numeric">
+            </div>
+            <div class="field mb-0">
+              <label for="highway">주말·공휴일 고속도로 통행료 (월, 원)</label>
+              <input type="number" id="highway" name="highway" value="30000" min="0" max="10000000" step="1000" inputmode="numeric">
+            </div>
+          </fieldset>
+
+          <button class="btn btn-primary btn-block" type="submit">감면액 계산하기</button>
+          <p class="small muted mt-2 mb-0">감면율이 조례·약관별로 다른 항목은 일반적인 기준을 기본값으로 두었습니다. 실제 금액은 신청 기관 안내를 확인하세요.</p>
+        </form>
+
+        <aside class="result" aria-live="polite">
+          <h2>연간 예상 절감액</h2>
+          <p class="result-sub"><span id="multiChildren">—</span> 가구 · 대상 <span id="multiCount">—</span></p>
+          <div class="result-main">
+            <span class="result-num" id="multiTotal">—</span>
+            <span class="result-cap">1년 동안 아낄 수 있는 금액</span>
+          </div>
+          <div class="result-split">
+            <div class="mini-stat"><span class="k">월 평균 절감</span><span class="v" id="multiMonthly">—</span></div>
+            <div class="mini-stat"><span class="k">신청 창구</span><span class="v" style="font-size:.9rem">한전·도시가스·주민센터</span></div>
+          </div>
+          <p class="result-sub" id="multiStatus"></p>
+
+          <div class="table-wrap" style="margin:0 0 14px">
+            <table class="band-table">
+              <caption class="sr-only">항목별 대상 여부와 연간 절감액</caption>
+              <thead><tr><th scope="col">항목</th><th scope="col">대상</th><th scope="col">감면</th><th scope="col" class="num">연간</th></tr></thead>
+              <tbody id="multiBody"></tbody>
+            </table>
+          </div>
+
+          <h3 style="font-family:var(--font-sans);font-size:.9rem;margin:14px 0 6px">신청·조건 메모</h3>
+          <ul class="small" id="multiNotes" style="padding-left:1.1em;color:var(--ink-soft)"></ul>
+          <p class="disclaimer">2026년 12월 기준. 전기·도시가스는 3자녀 이상, 나머지는 2자녀 이상 기준이 많지만 지자체 조례에 따라 다릅니다. 감면은 신청한 때부터 적용되며 소급되지 않는 경우가 많습니다.</p>
+          <a class="btn btn-ghost btn-block" href="../guides/multichild-discount-refund.html">소급 환급 신청법 보기</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="ad-slot" aria-hidden="true"></div></div>
+
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="article">
+        <h2>2026년 다자녀 기준, 어디까지 2자녀인가</h2>
+        <p>'2026년부터 다자녀는 2자녀'라는 말은 절반만 맞습니다. 자동차 취득세, 어린이집 우선입소, 주택 특별공급, KTX·SRT, K-패스, 고속도로 통행료는 2자녀부터 적용되지만, 주택용 전기요금과 도시가스 요금은 여전히 3자녀 이상을 기준으로 하는 경우가 많습니다. 수도·하수도와 공공체육시설은 지자체 조례에 따라 2자녀로 넓어지는 추세입니다.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>제도별 다자녀 기준과 근거(2026년)</caption>
+            <thead><tr><th scope="col">제도</th><th scope="col">자녀 수</th><th scope="col">혜택</th><th scope="col">근거</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">자동차 취득세</th><td>2명 이상(18세 미만)</td><td>2자녀 50% 경감, 3자녀 이상 면제</td><td>지방세특례제한법 제22조의2</td></tr>
+              <tr><th scope="row">어린이집 우선입소</th><td>2명 이상</td><td>1순위 100점 항목</td><td>영유아보육법 시행규칙 제29조</td></tr>
+              <tr><th scope="row">주택 특별공급</th><td>2명 이상(미성년)</td><td>물량 10~15% 별도 배정</td><td>주택공급에 관한 규칙 제40조</td></tr>
+              <tr><th scope="row">전기요금</th><td>3명 이상</td><td>월 30%, 최대 16,000원</td><td>한전 기본공급약관</td></tr>
+              <tr><th scope="row">도시가스</th><td>3명 이상</td><td>취사 420원, 난방 동절기 18,000원</td><td>도시가스 요금 경감 지침</td></tr>
+              <tr><th scope="row">KTX·SRT</th><td>2명 이상(25세 미만)</td><td>2자녀 30%, 3자녀 50%</td><td>코레일·SR 약관</td></tr>
+              <tr><th scope="row">고속도로 통행료</th><td>2명 이상(19세 미만)</td><td>2자녀 10%, 3자녀 20%</td><td>유료도로법 시행령</td></tr>
+              <tr><th scope="row">국립자연휴양림</th><td>2명 이상(19세 미만)</td><td>입장·주차 면제, 숙박 10~30%</td><td>산림청 고시</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>취득세는 승차정원까지 봐야 합니다</h2>
+        <p>6인 이하 승용차는 금액 한도가 붙습니다. 2자녀는 50% 경감이지만 최대 70만원, 3자녀 이상은 면제이지만 최대 140만원까지만 공제됩니다. 반면 7~10인승 승용차와 15인승 이하 승합차는 한도 없이 50% 경감 또는 면제가 적용됩니다. 다만 3자녀 이상이어도 취득세가 200만원을 넘으면 지방세특례제한법 제177조의2에 따라 85%만 감면되고 15%는 납부합니다.</p>
+        <p>감면은 가구당 한 대, 먼저 신청한 차량에만 적용됩니다. 차량 등록 전에 시·군·구 세무과에 감면 신청서를 내야 하며, 등록 후에는 소급 적용이 어렵습니다.</p>
+
+        <h2>신청하지 않으면 자동으로 깎이지 않습니다</h2>
+        <p>전기·가스·수도 요금은 신청일이 속한 달부터 적용되는 경우가 대부분입니다. 셋째가 태어났다고 요금이 저절로 내려가지 않습니다. 정부24의 행복출산 원스톱서비스로 출생신고할 때 전기·도시가스·지역난방 감면을 함께 신청할 수 있고, 이미 지나간 경우 한전(123)과 도시가스사에 따로 연락해야 합니다.</p>
+        <p>휴양림·체육시설·KTX는 이용 전에 다자녀 등록을 해 두어야 결제 단계에서 할인이 적용됩니다. 이미 이용한 뒤에는 영수증과 가족관계증명서를 가지고 시설에 소급 환급을 요청할 수 있는지 확인하세요. 자세한 절차는 <a href="../guides/multichild-discount-refund.html">다자녀 할인·소급 환급 가이드</a>에 정리했습니다.</p>
+
+        <h2>자주 묻는 질문</h2>
+        <div class="faq-list">
+          <details class="faq">
+            <summary>2자녀인데 전기요금 할인을 받을 수 있나요?</summary>
+            <div class="faq-body"><p>다자녀 기준으로는 받을 수 없습니다. 다만 출생 3년 미만 영아가 있는 출산가구, 5인 이상 대가족은 별도 기준으로 월 30%(최대 16,000원) 할인을 신청할 수 있습니다. 한전 123에 가구 상황을 알리고 확인하세요.</p></div>
+          </details>
+          <details class="faq">
+            <summary>감면율이 계산기와 다르게 나왔어요.</summary>
+            <div class="faq-body"><p>공공체육시설·수도는 지자체 조례에 따라, 휴양림은 휴양림별 고시에 따라 감면율이 다릅니다. 계산기의 감면율 선택값을 실제 조례에 맞게 바꾸면 금액이 다시 계산됩니다.</p></div>
+          </details>
+          <details class="faq">
+            <summary>자녀가 19세가 되면 모든 혜택이 끝나나요?</summary>
+            <div class="faq-body"><p>제도마다 다릅니다. 취득세는 만 18세 미만, 휴양림·고속도로는 만 19세 미만, KTX는 만 25세 미만을 기준으로 합니다. 자녀가 기준 나이를 넘기면 해당 항목만 대상에서 빠집니다.</p></div>
+          </details>
+          <details class="faq">
+            <summary>이미 받은 감면이 추징될 수 있나요?</summary>
+            <div class="faq-body"><p>취득세 감면 차량을 등록일부터 1년 안에 사망·혼인·해외이민 같은 사유 없이 팔면 감면세액이 추징될 수 있습니다. 배우자에게 이전하는 경우는 예외입니다. 다른 항목은 대부분 추징 규정이 없지만, 신청 조건이 바뀌면 감면이 중단될 수 있습니다.</p></div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <strong>다둥이육아랩</strong>
+        <p>다자녀·육아 지원금과 체크리스트를 한곳에 모은 생활 정보 허브입니다.</p>
+        <p><a href="mailto:asas907593@gmail.com">asas907593@gmail.com</a></p>
+      </div>
+      <div class="foot-col">
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="parental-benefit.html">부모급여·아동수당 총수령액</a></li>
+          <li><a href="multichild-discount.html">다자녀 감면액</a></li>
+          <li><a href="childcare-cost.html">보육료·아이돌봄 부담금</a></li>
+          <li><a href="child-tax-credit.html">자녀·출산 세액공제</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>안내</h3>
+        <ul>
+          <li><a href="../about.html">사이트 소개</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+          <li><a href="../contact.html">문의하기</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-disclaimer">본 사이트는 정부·지방자치단체의 공식 사이트가 아닙니다. 모든 안내는 2026년 12월 기준 공개 자료를 바탕으로 한 참고 정보입니다.</p>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> 다둥이육아랩 · FamilyKids Kit</span>
+      <span>최종 업데이트 2026년 12월 13일</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/common.js"></script>
+<script src="../js/calc-multichild.js"></script>
+</body>
+</html>

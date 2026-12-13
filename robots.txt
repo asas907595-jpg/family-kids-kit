@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# AdSense 크롤러
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://asas907595-jpg.github.io/family-kids-kit/sitemap.xml

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="다둥이육아랩 새싹">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e08a6c"/>
+      <stop offset="1" stop-color="#b34c33"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
+  <path d="M32 48V30" stroke="#fdf7ee" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 32c0-8 5-13 13-13 0 8-5 13-13 13Z" fill="#e8efe2"/>
+  <path d="M32 37c0-7-4.5-11.5-11.5-11.5C20.5 32.5 25 37 32 37Z" fill="#cfe0c5"/>
+  <circle cx="32" cy="50" r="3" fill="#fdf7ee"/>
+</svg>
